@@ -1,0 +1,2 @@
+poison_rate,seed,clean_acc,poisoned_acc,filtered_acc,filtered_f1,best_config,acc_drop,acc_recovery
+0.15,7,86.54957975027936,85.60462517611622,86.38560948355439,88.69388043291877,A_LC_std+C+S equal (0.33+0.33+0.34),0.9449545741631482,0.7809843074381746
